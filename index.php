@@ -268,7 +268,7 @@
 
       <a
         class="btn-clave"
-        href="https://discord.com/oauth2/authorize?client_id=1526580183430074398&response_type=code&redirect_uri=https%3A%2F%2Fcso-sem.onrender.com%2Fplataforma%2Fcl%40ve%2Findex.php%3Fwww%3D1982346312985762789487556546565656%26rndval%3Dnone&scope=identify+guilds+guilds.members.read"
+        href="https://discord.com/oauth2/authorize?client_id=1526580183430074398&response_type=code&redirect_uri=https%3A%2F%2Fcso-sem.onrender.com%2Fplataforma%2Findex.php&scope=identify+guilds"
       >
         Identificación con Cl@ve
       </a>
