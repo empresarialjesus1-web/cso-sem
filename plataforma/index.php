@@ -9,7 +9,7 @@ define('CLIENT_SECRET', 'LqU6NsjtM_9bBpbD1JDoo6UCFj-Qo7TL'); // Obtener en Devel
 define('BOT_TOKEN', 'MTUyNjU4MDE4MzQzMDA3NDM5OA.GVhOQy.Gk82_pgx7zspwmMHah4eq3tup4nMtChA2lxeNk');
 define('GUILD_ID', '1576216043041329312');
 define('ROL_MEDICO_ID', '1576216043091927161');
-define('REDIRECT_URI', 'https://cso-sem.onrender.com/plataforma/index.php');
+define('REDIRECT_URI', 'https://cso.sem.ftbr.es/plataforma/index.php');
 
 $oauth_url = 'https://discord.com/oauth2/authorize?client_id=' . CLIENT_ID
     . '&response_type=code&redirect_uri=' . urlencode(REDIRECT_URI)
