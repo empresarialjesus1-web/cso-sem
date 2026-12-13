@@ -5,7 +5,7 @@ session_start();
 // CONFIGURACIÓN DISCORD OAUTH2 Y BOT
 // ==========================================
 define('CLIENT_ID', '1526580183430074398');
-define('CLIENT_SECRET', 'MTUyNjU4MDE4MzQzMDA3NDM5OA.GVhOQy.Gk82_pgx7zspwmMHah4eq3tup4nMtChA2lxeNk'); // Obtener en Developer Portal -> OAuth2 -> General
+define('CLIENT_SECRET', 'LqU6NsjtM_9bBpbD1JDoo6UCFj-Qo7TL'); // Obtener en Developer Portal -> OAuth2 -> General
 define('BOT_TOKEN', 'MTUyNjU4MDE4MzQzMDA3NDM5OA.GVhOQy.Gk82_pgx7zspwmMHah4eq3tup4nMtChA2lxeNk');
 define('GUILD_ID', '1576216043041329312');
 define('ROL_MEDICO_ID', '1576216043091927161');
